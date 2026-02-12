@@ -113,7 +113,7 @@ export const About: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-xl font-bold text-white mb-2">3er Tiempo</h4>
-                  <p className="text-gray-400 leading-relaxed">Zona compartir con tu equipo después del partido. Reserva tu parrilla previamente al WhatsApp.</p>
+                  <p className="text-gray-400 leading-relaxed">Zona para compartir con tu equipo después del partido. Reserva tu parrilla previamente al WhatsApp.</p>
                 </div>
               </div>
             </div>
