@@ -104,7 +104,7 @@ export const About: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-xl font-bold text-white mb-2">Implementación Incluida</h4>
-                  <p className="text-gray-400 leading-relaxed">Balones disponibles con tu reserva para que solo te preocupes de jugar.</p>
+                  <p className="text-gray-400 leading-relaxed">Balones y palas de pádel disponibles con tu reserva para que solo te preocupes de jugar.(Utilízalos dejando tu carnet de identidad como garantía, implementos sujetos a disponibildiad)</p>
                 </div>
               </div>
               <div className="flex gap-6 group">
