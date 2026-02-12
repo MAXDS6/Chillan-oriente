@@ -20,7 +20,9 @@ export const Hero: React.FC = () => {
           CHILLÁN <span className="text-brand-orange">ORIENTE</span>
         </h1>
         <p className="mt-4 text-xl sm:text-2xl text-gray-300 max-w-3xl mx-auto font-light">
-          El complejo más grande de Ñuble. Fútbol, Pádel y mucho más en un solo lugar.
+          Uno de los complejos deportivos más grandes de Chillán. <strong className="text-white">Canchas de pádel techadas y fútbol de pasto sintético</strong>.
+          Reserva online, clases profesionales, equipamiento incluido y zona de parrillas.
+          <span className="block mt-2 text-lg text-gray-400">Tu mejor opción para deporte, eventos y diversión en familia.</span>
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center mb-16">
