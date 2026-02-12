@@ -8,18 +8,18 @@ export const Location: React.FC = () => {
 
   return (
     <section className="min-h-screen bg-black pb-24">
-       {/* Header Banner */}
-       <div className="relative h-[40vh] min-h-[300px] flex items-center justify-center overflow-hidden">
+      {/* Header Banner */}
+      <div className="relative h-[40vh] min-h-[300px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=2576&auto=format&fit=crop" 
-            alt="Ubicación Header" 
+          <img
+            src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=2576&auto=format&fit=crop"
+            alt="Ubicación Header"
             className="w-full h-full object-cover opacity-30"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
         </div>
         <div className="relative z-10 text-center px-4 animate-fade-in-up">
-          <h1 className="text-4xl md:text-6xl font-black text-white uppercase italic tracking-tighter mb-4">
+          <h1 className="text-4xl md:text-6xl font-black font-display text-white uppercase italic tracking-tighter mb-4">
             UBICACIÓN
           </h1>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto font-light">
@@ -39,12 +39,12 @@ export const Location: React.FC = () => {
                 </div>
                 <h4 className="text-2xl font-bold text-white mb-2">Chillán Oriente</h4>
                 <p className="text-gray-400 mb-4">
-                  Camino Colonia Bernardo O’Higgins 1562<br/>
+                  Camino Colonia Bernardo O’Higgins 1562<br />
                   Chillán, Región de Ñuble
                 </p>
               </div>
 
-              <a 
+              <a
                 href={googleMapsLink}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -57,13 +57,13 @@ export const Location: React.FC = () => {
 
             {/* Map Frame */}
             <div className="lg:col-span-2 h-96 lg:h-auto min-h-[400px] relative bg-gray-800">
-               <iframe 
+              <iframe
                 src={mapUrl}
-                width="100%" 
-                height="100%" 
-                style={{ border: 0 }} 
-                allowFullScreen={true} 
-                loading="lazy" 
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen={true}
+                loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 className="absolute inset-0 grayscale invert contrast-125 opacity-80 hover:opacity-100 transition-opacity duration-500"
                 title="Mapa Chillan Oriente"

@@ -7,15 +7,14 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-3">
-            {/* Changed bg-black to bg-white and increased scale */}
-            <div className="w-10 h-10 rounded-full overflow-hidden relative border border-white/10 bg-white flex items-center justify-center">
-              <img 
-                src="https://fal.media/files/penguin/ChIJJVKA1-DXaJYRXCGBYZUxlWI_image_0.png" 
-                alt="Chillán Oriente Logo" 
-                className="w-full h-full object-cover scale-125"
+            <div className="w-10 h-10 rounded-full overflow-hidden relative">
+              <img
+                src="/logo.jpg"
+                alt="Chillán Oriente Logo"
+                className="w-full h-full object-cover"
               />
             </div>
-            <span className="font-bold text-lg text-white">
+            <span className="font-bold font-display text-lg text-white">
               CHILLÁN <span className="text-brand-orange">ORIENTE</span>
             </span>
           </div>
@@ -25,15 +24,14 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="flex gap-4">
-             <a href="https://instagram.com/chillanoriente" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-brand-orange transition-colors">
-                <Instagram className="w-6 h-6" />
-                <span className="sr-only">Instagram</span>
-             </a>
-             {/* Placeholder for future Facebook if needed, keeping layout balanced */}
-             <a href="#" className="text-gray-400 hover:text-brand-orange transition-colors">
-                <Facebook className="w-6 h-6" />
-                <span className="sr-only">Facebook</span>
-             </a>
+            <a href="https://instagram.com/chillanoriente" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-brand-orange transition-colors">
+              <Instagram className="w-6 h-6" />
+              <span className="sr-only">Instagram</span>
+            </a>
+            <a href="https://facebook.com/chillanoriente" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-brand-orange transition-colors">
+              <Facebook className="w-6 h-6" />
+              <span className="sr-only">Facebook</span>
+            </a>
           </div>
         </div>
       </div>

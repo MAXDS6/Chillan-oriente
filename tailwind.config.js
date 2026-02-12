@@ -6,7 +6,15 @@ module.exports = {
     "./components/**/*.{js,ts,jsx,tsx}"
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        'brand-orange': '#ff6b00',
+        'brand-gray': '#1a1a1a',
+      },
+      fontFamily: {
+        'display': ['"Rubik Dirt"', 'system-ui', 'sans-serif'],
+      },
+    },
   },
   plugins: [],
 }

@@ -26,20 +26,18 @@ export const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex-shrink-0 flex items-center gap-3 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-            {/* Changed bg-black to bg-white to ensure logo visibility if it has black text/transparent bg */}
-            <div className="w-12 h-12 rounded-full overflow-hidden relative border border-white/10 bg-white flex items-center justify-center">
-               {/* Increased scale to 125% to ensure colored borders are cropped out */}
-              <img 
-                src="https://fal.media/files/penguin/ChIJJVKA1-DXaJYRXCGBYZUxlWI_image_0.png" 
-                alt="Chillán Oriente Logo" 
-                className="w-full h-full object-cover scale-125"
+            <div className="w-12 h-12 rounded-full overflow-hidden relative">
+              <img
+                src="/logo.jpg"
+                alt="Chillán Oriente Logo"
+                className="w-full h-full object-cover"
               />
             </div>
-            <span className="font-bold text-xl tracking-tight text-white">
+            <span className="font-bold font-display text-xl tracking-tight text-white">
               CHILLÁN <span className="text-brand-orange">ORIENTE</span>
             </span>
           </Link>
-          
+
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-8">
               {navLinks.map((link) => (
@@ -47,18 +45,17 @@ export const Navbar: React.FC = () => {
                   key={link.name}
                   to={link.path}
                   onClick={() => window.scrollTo(0, 0)}
-                  className={`px-3 py-2 rounded-md text-sm font-medium uppercase tracking-wider transition-colors ${
-                    isActive(link.path)
-                      ? 'text-brand-orange' 
-                      : 'text-gray-300 hover:text-brand-orange'
-                  }`}
+                  className={`px-3 py-2 rounded-md text-sm font-medium uppercase tracking-wider transition-colors ${isActive(link.path)
+                    ? 'text-brand-orange'
+                    : 'text-gray-300 hover:text-brand-orange'
+                    }`}
                 >
                   {link.name}
                 </Link>
               ))}
             </div>
           </div>
-          
+
           <div className="-mr-2 flex md:hidden">
             <button
               onClick={toggleMenu}
@@ -84,10 +81,9 @@ export const Navbar: React.FC = () => {
                   setIsOpen(false);
                   window.scrollTo(0, 0);
                 }}
-                className={`block px-3 py-4 rounded-md text-base font-bold uppercase text-center ${
-                    isActive(link.path)
-                      ? 'text-brand-orange bg-black/50' 
-                      : 'text-gray-300 hover:text-brand-orange hover:bg-black/50'
+                className={`block px-3 py-4 rounded-md text-base font-bold uppercase text-center ${isActive(link.path)
+                  ? 'text-brand-orange bg-black/50'
+                  : 'text-gray-300 hover:text-brand-orange hover:bg-black/50'
                   }`}
               >
                 {link.name}
